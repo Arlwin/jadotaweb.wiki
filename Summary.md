@@ -1,10 +1,9 @@
-# Summary
-## Purpose
+# Purpose
 
 The purpose of this project is to create a simple website where different users can submit their own Hero designs for Dota 2.
 This is also to test out a simple VueJS, Springboot with Firebase project.
 
-## Features
+# Features
 * Anonymous Users
   * Can view different Hero submissions
   * Can view other users
@@ -36,7 +35,7 @@ This is also to test out a simple VueJS, Springboot with Firebase project.
     * This Month
     * All Time
 
-## Tech Stack
+# Tech Stack
 * Java
 * Springboot
 * VueJS
